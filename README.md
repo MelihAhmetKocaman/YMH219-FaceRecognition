@@ -16,7 +16,7 @@ OpenCvSharp kütüphanesi ile kameradan veya resim dosyasından alınan görünt
 1. Visual Studio 2022 (17.8 veya üstü) ve **.NET 8 SDK** kurulu olmalıdır ("Masaüstü .NET geliştirme" iş yükü).
 2. Depoyu klonlayın:
    ```bash
-   git clone https://github.com/<kullanici-adi>/YMH219-FaceRecognition.git
+   git clone https://github.com/MelihAhmetKocaman/YMH219-FaceRecognition.git
    ```
 3. `FaceRecognition.sln` dosyasını Visual Studio ile açın.
    > İlk derlemede NuGet paketleri otomatik indirilir (~60 MB). Proje **x64** olarak derlenir.
