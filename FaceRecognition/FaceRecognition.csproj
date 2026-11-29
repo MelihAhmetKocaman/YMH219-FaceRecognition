@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <RootNamespace>FaceRecognition</RootNamespace>
+    <AssemblyName>FaceRecognition</AssemblyName>
+    <!-- OpenCvSharp yerel (native) kütüphaneleri 64 bit olarak yüklensin -->
+    <PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- OpenCvSharp4.Windows: OpenCV + contrib (face modülü / LBPH) Windows yerel kütüphaneleri -->
+    <PackageReference Include="OpenCvSharp4.Windows" Version="4.10.0.20241108" />
+    <!-- Mat <-> Bitmap dönüşümü (BitmapConverter) -->
+    <PackageReference Include="OpenCvSharp4.Extensions" Version="4.10.0.20241108" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Haar cascade yüz algılama modeli çıktı klasörüne kopyalanır -->
+    <None Update="Data\haarcascade_frontalface_default.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>
